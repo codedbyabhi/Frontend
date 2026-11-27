@@ -1,11 +1,79 @@
-1  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Naresh IT</title>
     <link rel="stylesheet" href="../Demo/node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        section{
+            display: flex;
+            flex-direction: row;
+        }
+        .card{
+            width: 400px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            margin: 20px;
+        }
+        .card-img{
+            width: 100%;
+            height: 200px;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
 
+        }
+        .card-body{
+            padding:20px
+        }
+        .card-title{
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .rating{
+            text-align: center;
+            color: goldenrod;
+
+        }
+        .course-details{
+            list-style: none;
+            margin-left: -30px;
+        }
+        .course-details li{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .card-footer{
+            display: grid;
+            grid-template-columns: 6fr 6fr;
+            text-align: center;
+            font-size: 20px;
+        }
+        .btn-enroll{
+            background-color: rgb(99, 99, 211);
+            color: whitesmoke;
+            padding:15px;
+            border-bottom-left-radius: 5px;
+        }
+        .btn-share{
+            background-color: rgb(211, 208, 208);
+            padding: 15px;
+            border-bottom-right-radius: 5px;
+
+        }
+        .rating-rate{
+            color: black;
+            font-size: 17px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
     
@@ -14,7 +82,6 @@
 
             <div class="card-header">
                 <img src="../Demo/public/images/01.jpg" class="card-img">
-
             </div>
 
             <div class="card-body">
@@ -24,26 +91,120 @@
                     <span class="bi bi-star-fill"></span>
                     <span class="bi bi-star-fill"></span>
                     <span class="bi bi-star-fill"></span>
-                    <span class="bi bi-star-half"></span>
-                    <span>4.5</span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="rating-rate">5</span>
 
                 </div>
                 <ul class="course-details">
-                    <li class="bi bi-calendar-date">Start : 29-Nov-2026</li>
-                    <li class="bi bi-person-fill">By : Expert </li>
-                    <li class="bi bi-clock-history">Duration : 6 Months </li>
+                    <li class="bi bi-calendar-date"> Start : 29-Nov-2026</li>
+                    <li class="bi bi-person-fill"> By : Expert </li>
+                    <li class="bi bi-clock-history"> Duration : 6 Months </li>
                 </ul>
-
             </div>
 
             <div class="card-footer">
                 <div class="btn-enroll">Enroll</div>
                 <div class="btn-share">
-                    <span class="bi bi-share-fill">Share</span>
+                    <span class="bi bi-share-fill"> Share</span>
                 </div>
             </div>
         </div>
 
+        <div class="card">
+
+            <div class="card-header">
+                <img src="../Demo/public/images/02.jpg" class="card-img">
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">.Net FullStack</div>
+                <div class="rating">
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-half"></span>
+                    <span class=""></span>
+                    <span class="rating-rate">3.5</span>
+
+                </div>
+                <ul class="course-details">
+                    <li class="bi bi-calendar-date"> Start : 01-Dec-2026</li>
+                    <li class="bi bi-person-fill"> By : Expert </li>
+                    <li class="bi bi-clock-history"> Duration : 3 Months </li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Enroll</div>
+                <div class="btn-share">
+                    <span class="bi bi-share-fill"> Share</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+
+            <div class="card-header">
+                <img src="../Demo/public/images/03.jpg" class="card-img">
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Python FullStack</div>
+                <div class="rating">
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-"></span>
+                   <span class="rating-rate">4</span>
+
+                </div>
+                <ul class="course-details">
+                    <li class="bi bi-calendar-date"> Start : 09-Dec-2026</li>
+                    <li class="bi bi-person-fill"> By : Expert </li>
+                    <li class="bi bi-clock-history"> Duration : 11 Months </li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Enroll</div>
+                <div class="btn-share">
+                    <span class="bi bi-share-fill"> Share</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+
+            <div class="card-header">
+                <img src="../Demo/public/images/04.jpg" class="card-img">
+            </div>
+
+            <div class="card-body">
+                <div class="card-title">Data Science</div>
+                <div class="rating">
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-fill"></span>
+                    <span class="bi bi-star-half"></span>
+                    <span class="rating-rate">4.5</span>
+
+                </div>
+                <ul class="course-details">
+                    <li class="bi bi-calendar-date"> Start : 23-Nov-2026</li>
+                    <li class="bi bi-person-fill"> By : Expert </li>
+                    <li class="bi bi-clock-history"> Duration : 4 Months </li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <div class="btn-enroll">Enroll</div>
+                <div class="btn-share">
+                    <span class="bi bi-share-fill"> Share</span>
+                </div>
+            </div>
+        </div>
     </section>
 </body>
 </html>
