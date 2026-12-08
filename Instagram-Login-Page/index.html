@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram</title>
+  <link rel="stylesheet" href="./src/styles/style.css">
+</head>
+<body>
+  <div class="main-box">
+    <div class="left-side">
+      <div class="top-logo">
+        <a href="#top"><span class="logo-text">Instagram</span></a>
+      </div>
+
+      <div class="hero-area">
+        <h1>See everyday<br>moments from your<br><span class="pink-text">close friends.</span></h1>
+
+        <div class="cards-area">
+          <div class="photo-card left-card">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Moment 1">
+            <span class="heart-icon">❤️</span>
+          </div>
+
+          <div class="photo-card right-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="Moment 3">
+            <span class="star-pill">★</span>
+            <div class="circle-pic">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Friend">
+            </div>
+          </div>
+
+          <div class="photo-card center-card">
+            <div class="top-bars">
+              <span class="bar active"></span>
+              <span class="bar"></span>
+            </div>
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=500&q=80" alt="Close friends">
+            <div class="emoji-box">😍 😂 🔥</div>
+            <div class="bottom-bar">
+              <span class="msg-box"></span>
+              <span class="like-sign">♡</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="login-container">
+        <div class="login-title">
+          <a href="#back" class="back-btn">&#10094;</a>
+          <h3>Log into Instagram</h3>
+        </div>
+
+        <form method="post" action="#">
+          <div class="form-field">
+            <label for="userid">Mobile number, username or email</label>
+            <div>
+              <input type="text" name="userid" id="userid" placeholder="Mobile number, username or email" pattern="^[A-Z][a-z]{3,14}$" title="Starts with 1 uppercase letter, remaining lowercase (4-15 characters)" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="pwd">Password</label>
+            <div>
+              <input type="password" name="pwd" id="pwd" placeholder="Password" pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[\W])[\w\W]{8,15}" title="8-15 characters with at least 1 uppercase letter, 1 number, and 1 special character" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <button type="submit" class="btn-login">Log in</button>
+          </div>
+
+          <div class="forgot-box">
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <div class="extra-buttons">
+            <div>
+              <button type="button" class="btn-fb"><span class="fb-badge">f</span> Log in with Facebook</button>
+            </div>
+            <div>
+              <button type="button" class="btn-create">Create new account</button>
+            </div>
+            <div class="meta-text">
+              <span>&infin; Meta</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-box">
+    <div class="links-row">
+      <a href="#">Meta</a>
+      <a href="#">About</a>
+      <a href="#">Blog</a>
+      <a href="#">Jobs</a>
+      <a href="#">Help</a>
+      <a href="#">API</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Locations</a>
+      <a href="#">Popular</a>
+      <a href="#">Instagram Lite</a>
+      <a href="#">Meta AI</a>
+      <a href="#">Music</a>
+      <a href="#">Threads</a>
+      <a href="#">Contact Uploading &amp; Non-Users</a>
+      <a href="#">Meta Verified</a>
+    </div>
+    <div class="copy-row">
+      <select name="lang" id="lang">
+        <option value="en" selected>English</option>
+        <option value="hi">Hindi</option>
+        <option value="te">Telugu</option>
+      </select>
+      <span>&copy; 2026 Instagram from Meta</span>
+    </div>
+  </div>
+</body>
+</html>
