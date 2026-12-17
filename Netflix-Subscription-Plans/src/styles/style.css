@@ -1,0 +1,129 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #111111;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 40px;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    .plans-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 28px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .card {
+      background-color: #1f272e;
+      border: 2px solid #e50914;
+      border-radius: 16px;
+      width: 310px;
+      padding: 32px 26px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card.standard {
+      padding: 42px 26px;
+    }
+
+    .card.popular {
+      border: 2px solid #ffd700;
+      box-shadow: 0 0 28px rgba(255, 215, 0, 0.35);
+      padding: 30px 26px 38px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #ffe01b;
+      color: #111111;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin: 0 auto 20px;
+    }
+
+    .logo {
+      color: #e50914;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .plan-name {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      color: #ff4d4d;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 26px;
+    }
+
+    .features li {
+      font-size: 14px;
+      color: #e5e7eb;
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .features li::before {
+      content: "✓ ";
+      color: #ffffff;
+      font-weight: bold;
+      margin-right: 6px;
+    }
+
+    .btn {
+      background-color: #008a00;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #00a300;
+    }
