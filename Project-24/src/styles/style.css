@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #181410 0%, #090807 75%);
+  color: #f5efe6;
+  overflow-x: hidden;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 50;
+  background: rgba(9, 8, 7, 0.78);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(229, 184, 85, 0.22);
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #f6dc88;
+  font-size: 20px;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+.hint {
+  font-size: 13px;
+  color: #b8aa96;
+}
+
+.scroll-wrapper {
+  height: 500vh;
+  position: relative;
+}
+
+.sticky-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.watch-assembly {
+  position: relative;
+  width: 420px;
+  height: 420px;
+}
+
+.watch-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.watch-layer svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.7));
+}
+
+/* Important for reliable SVG rotation across browsers */
+.gear-cw,
+.gear-ccw,
+.hand-hour,
+.hand-minute,
+.hand-second {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.part-card {
+  position: absolute;
+  left: 5%;
+  max-width: 290px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: rgba(20, 16, 12, 0.82);
+  border: 1px solid rgba(246, 220, 136, 0.32);
+  backdrop-filter: blur(10px);
+}
+
+.part-tag {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: #38bdf8;
+  margin-bottom: 6px;
+}
+
+.part-card h2 {
+  font-size: 19px;
+  color: #f6dc88;
+  margin-bottom: 6px;
+}
+
+.part-card p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #d6cbb9;
+}
+
+.progress-track {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #c99738, #f6dc88, #38bdf8);
+}
+
+@media (max-width: 900px) {
+  .watch-assembly {
+    width: 310px;
+    height: 310px;
+    transform: translateY(-35px);
+  }
+  .part-card {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 28px;
+    width: 90%;
+    max-width: 340px;
+    text-align: center;
+  }
+}

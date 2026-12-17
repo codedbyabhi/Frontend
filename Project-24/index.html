@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Analog Clock</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1b202c 0%, #0a0c10 75%);
+      color: #f3f4f6;
+    }
+
+    .clock-frame {
+      position: relative;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #242a38, #10131a);
+      box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.75),
+        inset 0 2px 6px rgba(255, 255, 255, 0.12),
+        inset 0 -6px 14px rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 6px solid #d4af37;
+    }
+
+    .clock-face {
+      position: relative;
+      width: 296px;
+      height: 296px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #141822 62%, #0c0f16 100%);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+
+    /* Hour markers */
+    .marker {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 2px;
+      height: 100%;
+      transform-origin: center center;
+    }
+
+    .marker::before {
+      content: "";
+      display: block;
+      margin: 8px auto 0;
+      width: 2px;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.35);
+      border-radius: 2px;
+    }
+
+    .marker.major::before {
+      width: 4px;
+      height: 18px;
+      background: #f5d77f;
+    }
+
+    /* Numbers for 12, 3, 6, 9 */
+    .num {
+      position: absolute;
+      font-size: 16px;
+      font-weight: 700;
+      color: #f5d77f;
+      transform: translate(-50%, -50%);
+    }
+
+    .num-12 { top: 34px; left: 50%; }
+    .num-3  { top: 50%; right: 18px; transform: translate(0, -50%); }
+    .num-6  { bottom: 18px; left: 50%; transform: translate(-50%, 0); }
+    .num-9  { top: 50%; left: 34px; }
+
+    /* Hands */
+    .hand {
+      position: absolute;
+      bottom: 50%;
+      left: 50%;
+      transform-origin: bottom center;
+      transform: translateX(-50%) rotate(0deg);
+      border-radius: 999px;
+    }
+
+    .hour-hand {
+      width: 7px;
+      height: 76px;
+      background: #f5d77f;
+      z-index: 3;
+    }
+
+    .minute-hand {
+      width: 4.5px;
+      height: 108px;
+      background: #f9fafb;
+      z-index: 4;
+    }
+
+    .second-hand {
+      width: 2px;
+      height: 122px;
+      background: #ef4444;
+      z-index: 5;
+    }
+
+    /* Center cap */
+    .center-cap {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #d4af37;
+      border: 2px solid #0c0f16;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+    }
+
+    .digital-readout {
+      position: absolute;
+      bottom: 68px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: #9ca3af;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="clock-frame">
+    <div class="clock-face" id="clockFace">
+      <div class="num num-12">12</div>
+      <div class="num num-3">3</div>
+      <div class="num num-6">6</div>
+      <div class="num num-9">9</div>
+
+      <div class="digital-readout" id="digitalTime">00:00:00</div>
+
+      <div class="hand hour-hand" id="hourHand"></div>
+      <div class="hand minute-hand" id="minuteHand"></div>
+      <div class="hand second-hand" id="secondHand"></div>
+      <div class="center-cap"></div>
+    </div>
+  </div>
+
+  <script>
+    const clockFace = document.getElementById("clockFace");
+    const hourHand = document.getElementById("hourHand");
+    const minuteHand = document.getElementById("minuteHand");
+    const secondHand = document.getElementById("secondHand");
+    const digitalTime = document.getElementById("digitalTime");
+
+    // Create 60 tick marks around the dial
+    for (let i = 0; i < 60; i++) {
+      const tick = document.createElement("div");
+      tick.className = i % 5 === 0 ? "marker major" : "marker";
