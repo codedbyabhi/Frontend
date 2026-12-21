@@ -4,10 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel Explorer</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100 bg-light">
 
-    <header></header>
-    
+    <header class="navbar navbar-expand-md navbar-dark bg-dark px-4">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-compass me-1"></i>TravelX
+        </a>
+        <div class="navbar-nav ms-auto gap-3">
+            <a class="nav-link" href="#">Home</a>
+            <a class="nav-link" href="#destinations">Destinations</a>
+            <a class="nav-link" href="#packages">Packages</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <section class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1>Explore The World <i class="bi bi-globe-americas"></i></h1>
+            <p class="mb-3">Discover amazing destinations and create unforgettable memories.</p>
+            <button class="btn btn-light">Book Now</button>
+        </div>
+    </section>
+
+    <main class="container my-4 flex-fill" id="destinations">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                    <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80" alt="Paris">
+                    <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Paris</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                    <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80" alt="Dubai">
+                    <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Dubai</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                    <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=700&q=80" alt="London">
+                    <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">London</span>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card border-0 rounded-3 shadow overflow-hidden position-relative h-100">
+                    <img class="w-100 h-100 object-fit-cover" src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=700&q=80" alt="Tokyo">
+                    <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Tokyo</span>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                            <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=700&q=80" alt="Singapore">
+                            <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Singapore</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                            <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=80" alt="Maldives">
+                            <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Maldives</span>
+                        </div>
+                    </div>
+                    <div class="col-md-8 ms-auto">
+                        <div class="card border-0 rounded-3 shadow overflow-hidden position-relative">
+                            <img class="w-100 object-fit-cover" height="200" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80" alt="Switzerland">
+                            <span class="position-absolute bottom-0 start-0 p-2 text-white fw-bold bg-dark bg-opacity-50 w-100">Switzerland</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+        @2026 TravelX
+    </footer>
+
 </body>
 </html>
